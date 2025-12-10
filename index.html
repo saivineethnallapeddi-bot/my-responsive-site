@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure - Explore the World</title>
+    
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h1 class="logo">ADVENTURE</h1>
+        <ul class="nav-links">
+            <li><a href="#home" onclick="closeMenu()">Home</a></li>
+            <li><a href="#events" onclick="closeMenu()">Events</a></li>
+            <li><a href="#tours" onclick="closeMenu()">Tours</a></li>
+            <li><a href="#pricing" onclick="closeMenu()">Pricing</a></li> <!-- New Link -->
+            <li><a href="#booking" class="ctn" onclick="closeMenu()">Book Now</a></li>
+        </ul>
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/menu--v1.png" class="menu-btn" alt="Menu">
+    </nav>
+
+    <!-- HEADER -->
+    <header id="home">
+        <div class="header-content" data-aos="fade-up">
+            <h2>Explore The Colorful World</h2>
+            <div class="line"></div>
+            <h1>A WONDERFUL GIFT</h1>
+            <a href="#tours" class="ctn">Start Exploring</a>
+        </div>
+    </header>
+
+    <!-- EVENTS -->
+    <section class="events" id="events">
+        <div class="title" data-aos="fade-up">
+            <h1>Upcoming Events</h1>
+            <div class="line"></div>
+        </div>
+        <div class="row">
+            <div class="col" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=800&auto=format&fit=crop" alt="Everest">
+                <h4>Everest Camp Trek</h4>
+                <p>Experience the thrill of a lifetime by trekking to the base of the world's highest mountain.</p>
+                <a href="#booking" class="ctn">Book Details</a>
+            </div>
+            <div class="col" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?q=80&w=800&auto=format&fit=crop" alt="Walking">
+                <h4>Walking Holidays</h4>
+                <p>Relax and enjoy nature with our guided walking tours through beautiful landscapes.</p>
+                <a href="#booking" class="ctn">Book Details</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOURS -->
+    <section class="tours" id="tours">
+        <div class="row">
+            <div class="content-col" data-aos="fade-right">
+                <h1>UPCOMING TOURS</h1>
+                <div class="line"></div>
+                <p>We have curated special tour packages for this summer. From the beaches of Thailand to the mountains of Switzerland, we have it all covered.</p>
+                <a href="#booking" class="ctn">Book Now</a>
+            </div>
+            <div class="image-col" data-aos="fade-left">
+                <div class="image-gallery">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=400" alt="Beach">
+                    <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?q=80&w=400" alt="Camping">
+                    <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=400" alt="City">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=400" alt="Safari">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW PRICING SECTION (Single Price & Price Family) -->
+    <section class="pricing" id="pricing">
+        <div class="title" data-aos="fade-up">
+            <h1>Our Pricing Packages</h1>
+            <div class="line"></div>
+            <p>Select the package that fits your adventure style.</p>
+        </div>
+        <div class="row">
+            
+            <!-- 1. Price Family Model -->
+            <div class="col price-col" data-aos="zoom-in-right">
+                <div class="price-header family-bg">
+                    <h3>Weekend Getaways</h3>
+                    <p>(Price Family - Any Trip Same Price)</p>
+                </div>
+                <div class="price-body">
+                    <h2 class="price-tag">₹5,000 <span style="font-size: 16px;">/ Person</span></h2>
+                    <p>Choose ANY destination below for a flat price:</p>
+                    <ul class="price-list">
+                        <li><i class="fas fa-check"></i> Coorg Hill Station</li>
+                        <li><i class="fas fa-check"></i> Pondicherry Beach</li>
+                        <li><i class="fas fa-check"></i> Araku Valley Train</li>
+                        <li><i class="fas fa-check"></i> Wayanad Camping</li>
+                    </ul>
+                    <a href="#booking" class="ctn">Choose Plan</a>
+                </div>
+            </div>
+
+            <!-- 2. Single Price Model -->
+            <div class="col price-col" data-aos="zoom-in-left">
+                <div class="price-header single-bg">
+                    <h3>Luxury Trips</h3>
+                    <p>(Single Price - Individual Rates)</p>
+                </div>
+                <div class="price-body">
+                    <p>Exclusive premium trips with individual pricing:</p>
+                    <div class="single-item">
+                        <span>Maldives (3 Days)</span>
+                        <span class="amount">₹45,000</span>
+                    </div>
+                    <div class="single-item">
+                        <span>Dubai (4 Days)</span>
+                        <span class="amount">₹60,000</span>
+                    </div>
+                    <div class="single-item">
+                        <span>Singapore (5 Days)</span>
+                        <span class="amount">₹75,000</span>
+                    </div>
+                    <div class="single-item">
+                        <span>Europe (7 Days)</span>
+                        <span class="amount">₹1,20,000</span>
+                    </div>
+                    <br>
+                    <a href="#booking" class="ctn" style="background:#484872;">View Details</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="title" data-aos="fade-up">
+            <h1>What Travelers Say</h1>
+            <div class="line"></div>
+        </div>
+        <div class="row">
+            <div class="col testimonial-col" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=150" class="user-img">
+                <div>
+                    <p>"The best travel agency I have ever used. The Price Family package was super affordable!"</p>
+                    <h3>- Sarah J.</h3>
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+            </div>
+            <div class="col testimonial-col" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150" class="user-img">
+                <div>
+                    <p>"I booked the Maldives Single Price trip. It was expensive but totally worth the luxury."</p>
+                    <h3>- Mike T.</h3>
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="booking-section" id="booking">
+        <div class="title" data-aos="zoom-in">
+            <h1>Book Your Trip</h1>
+            <div class="line"></div>
+            <p>Fill out the form below to confirm your adventure.</p>
+        </div>
+
+        <div class="booking-container" data-aos="flip-up">
+            <form onsubmit="return confirmBooking()">
+                <label>Name</label>
+                <input type="text" placeholder="Your Full Name" required>
+
+                <label>Phone</label>
+                <input type="number" placeholder="Phone Number" required>
+
+                <label>Package Type</label>
+                <select required>
+                    <option value="" disabled selected>Select Package</option>
+                    <option value="family">Weekend Getaways (₹5,000)</option>
+                    <option value="single">Luxury - Maldives (₹45,000)</option>
+                    <option value="single">Luxury - Dubai (₹60,000)</option>
+                </select>
+
+                <button type="submit" class="ctn" style="width:100%;">Confirm Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <section class="footer">
+        <p>123 Fifth Avenue, NY 10160, USA | Phone: 800-123-456</p>
+        <p>Copyright © 2024 Outdoor Adventure</p>
+    </section>
+
+    <button id="scrollToTopBtn" onclick="scrollToTop()">↑</button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, offset: 100 });
+
+        const menuBtn = document.querySelector('.menu-btn');
+        const navlinks = document.querySelector('.nav-links');
+
+        menuBtn.addEventListener('click', () => { navlinks.classList.toggle('mobile-menu'); });
+        function closeMenu() { navlinks.classList.remove('mobile-menu'); }
+
+        function confirmBooking() {
+            alert("🎉 Success! Your trip has been booked.");
+            return true; 
+        }
+
+        let mybutton = document.getElementById("scrollToTopBtn");
+        window.onscroll = function() {scrollFunction()};
+        function scrollFunction() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                mybutton.style.display = "block";
+            } else {
+                mybutton.style.display = "none";
+            }
+        }
+        function scrollToTop() {
+            document.body.scrollTop = 0;
+            document.documentElement.scrollTop = 0;
+        }
+    </script>
+</body>
+</html>
